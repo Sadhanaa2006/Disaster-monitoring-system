@@ -118,7 +118,7 @@ The central gateway subscribes to all three topics and receives the transmitted 
 ![Flood Monitoring](Output%20-%20Flood.png)
 
 ### 🔥 Fire Monitoring Output
-![Fire Monitoring](Output%20-%20Fire.png)
+![Fire Monitoring](Output%20-%20Fire%20.png)
 
 ### 🌫️ Air Pollution Monitoring Output
 ![Air Pollution Monitoring](Output%20-%20Air.png)
