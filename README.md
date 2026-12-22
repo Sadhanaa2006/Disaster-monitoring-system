@@ -112,24 +112,19 @@ The central gateway subscribes to all three topics and receives the transmitted 
 ## 📸 Screenshots
 
 ### Circuit Diagram
-
-![Circuit Diagram](Circuit Diagram.png)
+![Circuit Diagram](Circuit%20Diagram.png)
 
 ### 🌊 Flood Monitoring Output
-
-![Flood Monitoring](Output - Flood.png)
+![Flood Monitoring](Output%20-%20Flood.png)
 
 ### 🔥 Fire Monitoring Output
-
-![Fire Monitoring](Output - Fire.png)
+![Fire Monitoring](Output%20-%20Fire.png)
 
 ### 🌫️ Air Pollution Monitoring Output
-
-![Air Pollution Monitoring](Output - Air.png)
+![Air Pollution Monitoring](Output%20-%20Air.png)
 
 ### 🖥️ Central Gateway Output
-
-![Gateway Output](Output - Gateway.png)
+![Gateway Output](Output%20-%20Gateway.png)
 
 ## ⚙️ Working Principle
 
